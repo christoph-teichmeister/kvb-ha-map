@@ -3,6 +3,14 @@
 All notable changes to this add-on are documented here. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2026.10.9.1] - 2026-12-09
+
+### Security
+- certifi 2026.10.19 -> 2026.11.20.
+
+### Changed
+- charset-normalizer 3.5.3, idna 3.21, tzdata 2026.6.
+
 ## [2026.10.9] - 2026-10-30
 
 ### Changed
