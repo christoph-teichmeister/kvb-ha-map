@@ -3,6 +3,11 @@
 All notable changes to this add-on are documented here. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2026.12.0] - 2026-12-31
+
+### Changed
+- Synced bundled UI/library to kvb-hafas-client 2026.12.0 (@55dc74f).
+
 ## [2026.10.9.1] - 2026-12-09
 
 ### Security
